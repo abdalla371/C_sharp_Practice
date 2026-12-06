@@ -1,0 +1,10 @@
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\bin\Debug\StudResCalculator.exe.config
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\bin\Debug\StudResCalculator.exe
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\bin\Debug\StudResCalculator.pdb
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\obj\Debug\StudResCalculator.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\obj\Debug\StudResCalculator.Form1.resources
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\obj\Debug\StudResCalculator.Properties.Resources.resources
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\obj\Debug\StudResCalculator.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\obj\Debug\StudResCalculator.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\obj\Debug\StudResCalculator.exe
+C:\Users\HP\Downloads\StudResCalculator\StudResCalculator\obj\Debug\StudResCalculator.pdb
